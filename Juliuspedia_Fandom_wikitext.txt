@@ -1,0 +1,12 @@
+<!-- Replace YOUR-USERNAME with your actual GitHub username before saving the article. -->
+'''The Astorian Principality Stellar Cartography''' is an interactive three-dimensional cartographic resource for ''The Black Ship Universe'' (TBSU). It depicts the approximate spatial arrangement of 43 named stellar territories.
+
+== Interactive stellar cartography ==
+[[File:Astorian_Stellar_Cartography_3D_preview.png|800px|center|thumb|Preview of the 3D cartography. Open the interactive atlas using the link below.]]
+
+'''[https://YOUR-USERNAME.github.io/tbsu-stellar-cartography/ OPEN THE INTERACTIVE 3D ATLAS]'''
+
+The external interactive atlas allows readers to rotate the view, zoom, select territories, and examine their X, Y, and Z relationships.
+
+== Canon status ==
+The map's X-Y territorial outlines were reconstructed from the source two-dimensional map. Vertical territory boundaries (Z-axis positions and extents) are currently illustrative, editable values; they are not yet established canon. Distances are not calibrated in light-years or parsecs.
